@@ -1,5 +1,7 @@
 # EHDS Patient Summary Alignment
 
+Live site: [Patient Summary Viewer](https://ehds-patient-summary-alignment.ddeveloper72.dev/)
+
 EHDS Patient Summary Alignment is a small Flask application for reviewing FHIR Patient Summary bundles as human-readable HTML. It was built to support comparison between an original IPS bundle, an EHDS/EU validator-facing bundle, and an Irish fully enhanced EHDS-aligned bundle.
 
 The application helps reviewers answer two practical questions:
